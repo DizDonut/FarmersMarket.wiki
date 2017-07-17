@@ -1,7 +1,7 @@
 # Project Name: My Farmers Market
 ## Team Members: Jim Gray, Stacy Feldstein, Stephen Hopkins, Mike Bechtel (Group 2: M/W)
 ### Presentation Date: July 24, 2017
-### [Slide Presentation](https://docs.google.com/presentation/d/1mEJJLUaw3dDoVgSS3orJYzslM6nBu98smOP-eKaZZ1Q/edit#slide=id.p)
+### [Slide Presentation - Editable](https://docs.google.com/presentation/d/1mEJJLUaw3dDoVgSS3orJYzslM6nBu98smOP-eKaZZ1Q/edit#slide=id.p)
 #### Summary
 Search for local farmers markets in the US. Search result returns list of farmers markets based on ZIP code, directions, hours and days of week in operation. User can provide comments/ratings on the farmers market.
 #### Additional features (pending research and time available)
