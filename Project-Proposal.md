@@ -1,4 +1,3 @@
-Project Proposal
 Team Members: Jim Gray, Stacy Feldstein, Stephen Hopkins, Mike Bechtel (Group 2: M/W)
 Project Name: My Farmers Market
 
