@@ -8,7 +8,7 @@ Summary: Search for local farmers markets in the US. Search result returns list 
 Additional features (pending research and time available): Provide lists of foods in season based on ZIP code provided. Recipe suggestions from Pinterest based on foods in season.
 Technologies used:
 API:
-USDA Farmers Market API: https://search.ams.usda.gov/farmersmarkets/v1/svcdesc.html 
+USDA Farmers Market API 
 Google Maps JavaScript API: https://developers.google.com/maps/documentation/javascript/ 
 Google Maps Embed API: https://developers.google.com/maps/documentation/embed/guide
 Pinterest API: https://developers.pinterest.com/docs/sdks/js/ 
